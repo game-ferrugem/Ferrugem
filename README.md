@@ -16,7 +16,9 @@ O jogador extrai minérios, transforma em produtos cada vez mais complexos e lig
 
 ## Em resumo
 
-- 34 máquinas, 36 itens, 40 níveis e 1.619 conquistas.
+- 49 máquinas, 50 itens, 40 níveis e 1.619 conquistas.
+- 🚀 **Além da Terra** (v21): no nível 40 começam os mega projetos, o 🔄 Renascer e os mapas da 🌙 Lua e de 🔴 Marte.
+- 🤝 Convide amigos pelo seu link e ganhe títulos.
 - Funciona no computador e no celular (com modo de tela simplificada).
 - Salva o progresso no navegador e, com uma conta (👤), dá para continuar em outro aparelho e aparecer no 🏅 Top global.
 - Funciona sem internet: basta abrir o `index.html`.

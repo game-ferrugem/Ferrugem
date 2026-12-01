@@ -357,11 +357,12 @@ A melhor forma de apresentar o jogo é deixar o visitante construir a própria l
 
 ## Histórico de versões
 
-O jogo passou por 13 versões. A versão aparece no topo da tela (no celular, no menu ☰).
+O jogo passou por várias versões. A versão aparece no topo da tela (no celular, no menu ☰).
 
 | Versão | Data | O que mudou |
 | --- | --- | --- |
 | v13 | 04/11/2026 | Desenho 7 vezes mais rápido, modo ⚡ Gráficos leves automático, menu ☰ também no computador, espaço livre para o selo da Netlify, publicação no GitHub |
+| v21 | 01/12/2026 | **Temporada 3** e **🚀 Além da Terra** (aparece no nível 40): 3 mega projetos (Estação Espacial, Colônia na Lua, Nave para Marte) com a Doca do projeto, 🔄 Renascer com bônus permanente, mapas 🌙 Lua e 🔴 Marte, 15 máquinas novas, 📐 plantas salvas, Top 💰/🔄 com a corrida da nave e 🤝 convite de amigos com títulos |
 | v14 | 11/11/2026 | Contas online e 🏅 Top global ligados, 🏷 títulos de conquista, tela de abertura com créditos, reinício geral (temporada nova) e saída do 🔗 Link do jogo |
 | v12 | 03/11/2026 | 14 fábricas novas com veículos (bicicleta a foguete), bauxita e alumínio, borracha e pneus, 40 níveis, máquinas até o nível 10, 1.619 conquistas com abas, botão 🏗 Mais no computador |
 | v11 | 27/10/2026 | Petróleo, refinaria, baterias, carro elétrico e reator de fusão; cristais que renascem; mapa 180 × 130; painel do celular em gaveta; sons; árvores, nuvens e efeitos; esteiras mais rápidas por nível |
